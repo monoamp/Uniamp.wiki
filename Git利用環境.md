@@ -1,4 +1,4 @@
-# Gitの設定
+## Gitの設定
 * グローバルのユーザ名設定
 ```
 git config --global user.name ユーザ名
@@ -20,7 +20,7 @@ git config --global alias.l "log --graph --decorate=full"
 ```
 <br>
 
-# Macターミナルの表示設定
+### Macターミナルの表示設定
 * 新規プロファイル作成
 
 1. メニューの[ターミナル]→[環境設定]をクリック
