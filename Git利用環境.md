@@ -14,7 +14,7 @@ git config --global user.email メールアドレス
 git config --global color.ui true
 ```
 <br>
-* ログ表示のエイリアス設定
+* ログ表示コマンドオプションのエイリアス設定
 ```
 git config --global alias.l "log --graph --decorate=full"
 ```
