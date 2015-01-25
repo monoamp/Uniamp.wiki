@@ -1,4 +1,4 @@
-## Gitの設定
+### Gitの設定
 * グローバルのユーザ名設定
 ```
 git config --global user.name ユーザ名
